@@ -11,8 +11,7 @@ mono-learn/
 ├── clusters/     # Cluster-specific Flux sync and vars
 ├── base/         # Base app definitions for GitOps
 ├── overlays/     # Environment overlays (dev/stg/prod)
-├── templates/    # GitLab CI/CD component templates
-└── docs/         # Project documentation
+└── templates/    # GitLab CI/CD component templates
 ```
 
 ## Quick start
@@ -20,7 +19,7 @@ mono-learn/
 1. Clone with submodules:
 
 ```bash
-git clone --recurse-submodules https://github.com/dxas90/mono-learn.git
+git clone --recurse-submodules https://gitlab.com/dxas90/mono-learn.git
 cd mono-learn
 ```
 
@@ -61,6 +60,26 @@ Reusable pipeline components live under [templates/README.md](templates/README.m
 ## Documentation
 
 Start with [templates/docs/GETTING_STARTED.md](templates/docs/GETTING_STARTED.md) and [templates/docs/WORKFLOW.md](templates/docs/WORKFLOW.md).
+
+### Documentation index
+
+- [CLAUDE.md](CLAUDE.md) — Repository overview and contributor/agent guidance.
+- [apps/README.md](apps/README.md) — Per-directory README for application submodules.
+- [base/README.md](base/README.md) — Per-directory README for base app definitions.
+- [bootstrap/README.md](bootstrap/README.md) — Per-directory README for Flux + cluster bootstrap manifests.
+- [clusters/README.md](clusters/README.md) — Per-directory README for cluster-specific Flux sync and vars.
+- [overlays/README.md](overlays/README.md) — Per-directory README for environment overlays.
+- [scripts/README.md](scripts/README.md) — Per-directory README for helper scripts.
+- [templates/README.md](templates/README.md) — Per-directory README for GitLab CI/CD component templates.
+- [templates/docs/GETTING_STARTED.md](templates/docs/GETTING_STARTED.md) — Getting started guide.
+- [templates/docs/WORKFLOW.md](templates/docs/WORKFLOW.md) — Development and GitOps workflow guide.
+- [templates/docs/ARCHITECTURE.md](templates/docs/ARCHITECTURE.md) — Architecture overview.
+- [templates/docs/MIGRATION.md](templates/docs/MIGRATION.md) — Migration guide.
+- [templates/docs/QUICKREF.md](templates/docs/QUICKREF.md) — Quick reference.
+- [templates/docs/SECURITY.md](templates/docs/SECURITY.md) — Security guidance.
+- [templates/docs/CONTRIBUTING.md](templates/docs/CONTRIBUTING.md) — Contributing guide.
+- [templates/docs/SUMMARY.md](templates/docs/SUMMARY.md) — Documentation summary.
+- [templates/docs/LICENSE.md](templates/docs/LICENSE.md) — License details.
 
 ## License
 
