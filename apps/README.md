@@ -9,6 +9,7 @@ This folder contains Git submodules for each application. The submodule definiti
 | learn-go | [apps/learn-go](learn-go/README.md) | Go API service |
 | learn-python | [apps/learn-python](learn-python/README.md) | Python API service |
 | learn-rust | [apps/learn-rust](learn-rust/README.md) | Rust API service |
+| learn-ruby | [apps/learn-ruby](learn-ruby/README.md) | Ruby API service |
 | mesh | [apps/mesh](mesh/README.md) | GraphQL Mesh gateway |
 | ui | [apps/ui](ui/README.md) | Web UI for API exploration |
 

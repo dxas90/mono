@@ -10,6 +10,7 @@ overlays/
 │   ├── learn-go/
 │   ├── learn-python/
 │   ├── learn-rust/
+│   ├── learn-ruby/
 │   ├── mesh/
 │   └── ui/
 ├── stg/

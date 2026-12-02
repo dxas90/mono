@@ -13,3 +13,6 @@
 [submodule "apps/ui"]
 	path = apps/ui
 	url = https://github.com/dxas90/learn-node-ui.git
+[submodule "apps/learn-ruby"]
+	path = apps/learn-ruby
+	url = https://github.com/dxas90/learn-ruby.git
