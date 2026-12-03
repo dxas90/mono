@@ -41,6 +41,7 @@ git submodule update --init --recursive --remote
 | --- | --- | --- |
 | learn-go | [apps/learn-go](apps/learn-go/README.md) | Go API service |
 | learn-python | [apps/learn-python](apps/learn-python/README.md) | Python API service |
+| learn-php | [apps/learn-php](apps/learn-php/README.md) | PHP API service |
 | learn-rust | [apps/learn-rust](apps/learn-rust/README.md) | Rust API service |
 | mesh | [apps/mesh](apps/mesh/README.md) | GraphQL Mesh gateway |
 | ui | [apps/ui](apps/ui/README.md) | Web UI for API exploration |

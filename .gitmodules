@@ -4,6 +4,9 @@
 [submodule "apps/learn-python"]
 	path = apps/learn-python
 	url = https://github.com/dxas90/learn-python.git
+[submodule "apps/learn-php"]
+	path = apps/learn-php
+	url = https://github.com/dxas90/learn-php.git
 [submodule "apps/learn-go"]
 	path = apps/learn-go
 	url = https://github.com/dxas90/learn-go.git
